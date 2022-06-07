@@ -1,1 +1,2 @@
-Welcome to the raportowanie-zakonczonych-prac wiki!
+MicroFrontend pozwalający na dodanie nowej zakończonej pracy.
+Pozwala na łatwe wyszukanie pracownika, zlecenia, elementu, operacji oraz wprowadzenie godzin rozpoczęcia i zakończenia.
